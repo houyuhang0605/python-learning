@@ -1,0 +1,11 @@
+# Python 虚拟环境
+.venv/
+venv/
+
+# PyCharm 配置
+.idea/
+*.iml
+
+# Python 缓存
+__pycache__/
+*.py[cod]
